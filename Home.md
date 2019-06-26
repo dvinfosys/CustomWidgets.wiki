@@ -9,5 +9,6 @@ you could customize following UI controls in your Android application
 * NormalSwitch
 * NormalToggleButton
 * CircleImageView
-* VPVideoPlayer
-* ToastView
+* [CustomSeekBar](https://github.com/dvinfosys/CustomWidgets/wiki/CustomSeekBar)
+* [VPVideoPlayer](https://github.com/dvinfosys/CustomWidgets/wiki/VPVideoPlayer)
+* [ToastView](https://github.com/dvinfosys/CustomWidgets/wiki/ToastView)
