@@ -12,3 +12,4 @@ you could customize following UI controls in your Android application
 * [CustomSeekBar](https://github.com/dvinfosys/CustomWidgets/wiki/CustomSeekBar)
 * [VPVideoPlayer](https://github.com/dvinfosys/CustomWidgets/wiki/VPVideoPlayer)
 * [ToastView](https://github.com/dvinfosys/CustomWidgets/wiki/ToastView)
+* [Number Counter](https://github.com/dvinfosys/CustomWidgets/wiki/Number-Counter)
