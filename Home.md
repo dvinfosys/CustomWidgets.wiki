@@ -13,3 +13,4 @@ you could customize following UI controls in your Android application
 * [VPVideoPlayer](https://github.com/dvinfosys/CustomWidgets/wiki/VPVideoPlayer)
 * [ToastView](https://github.com/dvinfosys/CustomWidgets/wiki/ToastView)
 * [Number Counter](https://github.com/dvinfosys/CustomWidgets/wiki/Number-Counter)
+* [CountdownView](https://github.com/dvinfosys/CustomWidgets/wiki/CountdownView)
