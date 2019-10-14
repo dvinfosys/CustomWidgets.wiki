@@ -1,5 +1,3 @@
-<p><h1 align="left">PAPER ONBOARDING</h1></p>
-
 ## Requirements
 - Android 4.0.3 IceCreamSandwich (API lvl 15) or greater
 - Your favorite IDE
