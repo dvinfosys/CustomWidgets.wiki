@@ -15,3 +15,4 @@ you could customize following UI controls in your Android application
 * [Number Counter](https://github.com/dvinfosys/CustomWidgets/wiki/Number-Counter)
 * [CountdownView](https://github.com/dvinfosys/CustomWidgets/wiki/CountdownView)
 * [Spotlight](https://github.com/dvinfosys/CustomWidgets/wiki/Spotlight)
+* [PAPER ONBOARDING](https://github.com/dvinfosys/CustomWidgets/wiki/PAPER-ONBOARDING)
