@@ -17,3 +17,4 @@ you could customize following UI controls in your Android application
 * [Spotlight](https://github.com/dvinfosys/CustomWidgets/wiki/Spotlight)
 * [PAPER ONBOARDING](https://github.com/dvinfosys/CustomWidgets/wiki/PAPER-ONBOARDING)
 * [Expanding Collection](https://github.com/dvinfosys/CustomWidgets/wiki/Expanding-Collection)
+* [DAlert Dialog](https://github.com/dvinfosys/CustomWidgets/wiki/DAlert-Dialog)
